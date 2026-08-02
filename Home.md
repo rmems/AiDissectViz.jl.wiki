@@ -1,1 +1,87 @@
-Welcome to the XAIDissect_Viz.jl wiki!
+# XAIDissect_Viz.jl
+
+**Grok-1 MoE Atmosphere** — interactive visualization of xai-dissect reports for the 64-block, 8-expert Grok-1 Mixture-of-Experts architecture.
+
+| | |
+|--|--|
+| **Version** | 0.1.0 |
+| **Tip (main)** | `086f291` |
+| **Julia package** | `XAIDissectViz` |
+| **Repo** | https://github.com/rmems/XAIDissect_Viz.jl |
+| **Live wiki** | https://github.com/rmems/XAIDissect_Viz.jl/wiki |
+| **Cubic AI Wiki** | https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl |
+
+## Attribution
+
+- **Maintained by:** Grok Build: Grok 4.5 (high)
+- **Primary outline source:** Cubic AI Wiki — mirrored into this GitHub wiki
+- **Package source of truth:** https://github.com/rmems/XAIDissect_Viz.jl @ `086f291`
+
+## Start Here
+
+| Page | Description |
+|------|-------------|
+| [Overview](Overview) | Short hub map |
+| [Introduction](Introduction) | Cubic `page-intro` |
+| [Quick Start Guide](Quick-Start-Guide) | Cubic `page-quick-start` |
+| [Project Scope & Limitations](Project-Scope-and-Limitations) | Cubic `page-scope` |
+| [System Architecture Overview](System-Architecture-Overview) | Cubic `page-arch-overview` |
+| [Backend Selection: CPU vs CUDA](Backend-Selection-CPU-vs-CUDA) | Cubic `page-cpu-cuda` |
+| [Interactive Atmosphere Viewer](Interactive-Atmosphere-Viewer) | Cubic `page-atmosphere` |
+| [Router Dynamics Simulation](Router-Dynamics-Simulation) | Cubic `page-router-dynamics` |
+| [Router Frame Caching Engine](Router-Frame-Caching-Engine) | Cubic `page-frame-cache` |
+| [XAI-Dissect Report Loader](XAI-Dissect-Report-Loader) | Cubic `page-report-loader` |
+| [JSON Report Schema](JSON-Report-Schema) | Cubic `page-json-schema` |
+
+## All pages
+
+- [Introduction](Introduction)
+- [Quick Start Guide](Quick-Start-Guide)
+- [Project Scope & Limitations](Project-Scope-and-Limitations)
+- [System Architecture Overview](System-Architecture-Overview)
+- [Backend Selection: CPU vs CUDA](Backend-Selection-CPU-vs-CUDA)
+- [Interactive Atmosphere Viewer](Interactive-Atmosphere-Viewer)
+- [Router Dynamics Simulation](Router-Dynamics-Simulation)
+- [Router Frame Caching Engine](Router-Frame-Caching-Engine)
+- [XAI-Dissect Report Loader](XAI-Dissect-Report-Loader)
+- [JSON Report Schema](JSON-Report-Schema)
+- [Strict Data Loading Policy](Strict-Data-Loading-Policy)
+- [GLMakie Visualization Canvas](GLMakie-Visualization-Canvas)
+- [Interactive GUI Controls](Interactive-GUI-Controls)
+- [Rendering Risk & Readiness Heatmaps](Rendering-Risk-and-Readiness-Heatmaps)
+- [CPU Backend Implementation](CPU-Backend-Implementation)
+- [CUDA Backend Implementation](CUDA-Backend-Implementation)
+- [GPU Visual Kernels](GPU-Visual-Kernels)
+- [Batch Processing & Top-K Selection](Batch-Processing-and-Top-K-Selection)
+- [Grok-1 Architecture Mapping](Grok-1-Architecture-Mapping)
+- [Synthetic Logit Generation](Synthetic-Logit-Generation)
+- [Environment and Dependency Setup](Environment-and-Dependency-Setup)
+- [Headless Server Configuration](Headless-Server-Configuration)
+- [Testing and Gating Strategy](Testing-and-Gating-Strategy)
+- [Continuous Integration Workflow](Continuous-Integration-Workflow)
+- [Cursor Cloud Development Guide](Cursor-Cloud-Development-Guide)
+- [Customizing Visuals and Metrics](Customizing-Visuals-and-Metrics)
+- [Benchmarking the Engines](Benchmarking-the-Engines)
+
+## Quick start
+
+```julia
+using XAIDissectViz
+ENV["XAI_DISSECT_REPORTS"] = "/path/to/exports"
+bundle = load_report_bundle(ENV["XAI_DISSECT_REPORTS"])
+backend = cuda_available() ? CUDABackend() : CPUBackend()
+launch_atmosphere(bundle; backend = backend)
+```
+
+## Sources
+
+- Package: https://github.com/rmems/XAIDissect_Viz.jl @ `086f291`
+- Cubic AI Wiki: https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl
+- Mirrored by: Grok Build: Grok 4.5 (high)
+
+
+---
+
+*Last updated: 2026-08-02*
+*Updated by: Grok Build: Grok 4.5 (high)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
