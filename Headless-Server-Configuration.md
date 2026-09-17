@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-headless-config mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-headless-config mirrored_by=KAI (2026-09-16 refresh) -->
 
 # Headless Server Configuration
 
@@ -7,11 +7,11 @@
 
 The following files were used as context for generating this wiki page:
 
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
 </details>
 
 # Headless Server Configuration
@@ -59,7 +59,7 @@ Specific system-level libraries are required to support the headless execution o
 | `xvfb` | Virtual X server for headless display context | Required for Precompile/GUI |
 | `libgl1` | OpenGL vendor-neutral dispatch library | Required for Graphics |
 | `mesa-utils` | Mesa GL utilities for software rendering | Required for Headless GL |
-| `Julia 1.12.6` | Pinned runtime version specified in `Manifest.toml` | Mandatory |
+| `Julia 1.12.6` | Pinned dev runtime version in `Manifest.toml` (package compat Julia 1.11) | Mandatory |
 | `NVIDIA Drivers` | Required for Blackwell SM_120 acceleration | Optional (Fallback to CPU) |
 
 Sources: [AGENTS.md:9-11, 29-31](), [Manifest.toml:4](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml)
@@ -137,6 +137,6 @@ Sources: [AGENTS.md:57-61](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

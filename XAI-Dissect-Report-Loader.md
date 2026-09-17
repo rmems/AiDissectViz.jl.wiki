@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-report-loader mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-report-loader mirrored_by=KAI (2026-09-16 refresh) -->
 
 # XAI-Dissect Report Loader
 
@@ -7,11 +7,11 @@
 
 The following files were used as context for generating this wiki page:
 
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
 </details>
 
 # XAI-Dissect Report Loader
@@ -60,7 +60,6 @@ The loader leverages several Julia packages to handle data parsing and structure
 | :--- | :--- | :--- |
 | `XAIReportBundle` | The primary data structure holding the parsed JSON metadata. | [README.md:104](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md) |
 | `JSON3` | High-performance JSON parsing library used for ingestion. | [Project.toml:13](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Project.toml) |
-| `DataFrames` | Used for structured manipulation of report data post-loading. | [Project.toml:10](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Project.toml) |
 | `XAI_DISSECT_REPORTS` | Environment variable used to point the loader to the report directory. | [README.md:18-20](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md) |
 
 ## Integration with Simulation
@@ -76,6 +75,6 @@ Sources: [README.md:9-16](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/R
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

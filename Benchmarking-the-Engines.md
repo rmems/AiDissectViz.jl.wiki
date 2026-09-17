@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-benchmarking mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-benchmarking mirrored_by=KAI (2026-09-16 refresh) -->
 
 # Benchmarking the Engines
 
@@ -7,12 +7,12 @@
 
 The following files were used as context for generating this wiki page:
 
-- [examples/bench_cuda_atmosphere.jl](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/examples/bench_cuda_atmosphere.jl)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
+- [examples/bench_cuda_atmosphere.jl](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/examples/bench_cuda_atmosphere.jl)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
 </details>
 
 # Benchmarking the Engines
@@ -25,7 +25,7 @@ The benchmarking system ensures that the synthetic router dynamics—specificall
 Sources: [README.md:47-51](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [examples/bench_cuda_atmosphere.jl:1-10](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/examples/bench_cuda_atmosphere.jl)
 
 ## Execution Environment and Dependencies
-The benchmarking engine operates within a pure Julia environment, specifically targeting Julia 1.12. It leverages specialized libraries for numerical computation and GPU acceleration.
+The benchmarking engine operates within a pure Julia environment, specifically targeting Julia 1.12 (dev pin 1.12.6; package compat 1.11). It leverages specialized libraries for numerical computation and GPU acceleration.
 
 ### Core Dependencies
 | Dependency | Purpose |
@@ -108,6 +108,6 @@ Benchmarking the Engines provides a robust framework for validating the performa
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

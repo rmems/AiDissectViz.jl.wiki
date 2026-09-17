@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-intro mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-intro mirrored_by=KAI (2026-09-16 refresh) -->
 
 # Introduction
 
@@ -7,11 +7,11 @@
 
 The following files were used as context for generating this wiki page:
 
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
 </details>
 
 # Introduction
@@ -76,7 +76,7 @@ sequenceDiagram
     participant Cache as RouterFrameCache
     participant Backend as Compute Backend
     
-    App->>Cache: get_frame(token, block)
+    App->>Cache: get_frame(cache, block, token_idx)
     Cache-->>App: Top-k / Confidence Data
     App->>Backend: update_activity_field!
     activate Backend
@@ -92,14 +92,14 @@ Sources: [README.md:70-75](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ## Technical Environment and Dependencies
 
-The project is strictly Julia-based and requires version **1.12.6**. It does not use Node.js, Python, or Docker.
+The project is strictly Julia-based. The development runtime pins **Julia 1.12.6** (`Manifest.toml`); package compatibility is **Julia 1.11** (`Project.toml`). It does not use Node.js, Python, or Docker.
 
 ### Project Dependencies
 The system leverages the Julia ecosystem for visualization and graph theory.
 
 *   **Visualization:** `Makie`, `GLMakie` (requires OpenGL/X display).
 *   **Graph Logic:** `Graphs`, `GraphMakie`.
-*   **Data Handling:** `JSON3`, `DataFrames`, `TOML`.
+*   **Data Handling:** `JSON3`, `TOML`.
 *   **Hardware:** `CUDA.jl` (version 6.1.0) for NVIDIA GPU acceleration.
 
 Sources: [Project.toml:7-29](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Project.toml), [AGENTS.md:9-11](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md)
@@ -108,7 +108,7 @@ Sources: [Project.toml:7-29](https://github.com/rmems/XAIDissect_Viz.jl/blob/mai
 The package includes specific support for NVIDIA Blackwell (SM 12.0) architectures. CUDA kernels are loaded lazily to ensure that the package remains lightweight on headless or non-GPU systems.
 
 *   **Visual Kernels:** `activity_decay_kernel!`, `topk_boost_kernel!`, `clamp_kernel!`.
-*   **Verification:** The system provides tools to verify CPU vs CUDA match with a tolerance of `atol < 1e-5`.
+*   **Verification:** The system provides tools to verify CPU vs CUDA match with a tolerance of `atol=1e-5`.
 
 Sources: [README.md:70-75](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [REVIEW.md:57-69](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
 
@@ -132,6 +132,6 @@ Sources: [README.md:1-10](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/R
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

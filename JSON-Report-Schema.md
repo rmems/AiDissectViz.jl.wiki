@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-json-schema mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-json-schema mirrored_by=KAI (2026-09-16 refresh) -->
 
 # JSON Report Schema
 
@@ -7,12 +7,12 @@
 
 The following files were used as context for generating this wiki page:
 
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [format/Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/format/Manifest.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [format/Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/format/Manifest.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
 </details>
 
 # JSON Report Schema
@@ -69,7 +69,7 @@ The reports are categorized into five primary metadata domains that describe the
 | **Routing** | Data regarding the top-k expert selection and token routing. | Entropy, Confidence, Top-K indices. |
 | **Inventory** | Structural layout of the 64 blocks and 8 experts. | Block IDs, Expert IDs, layer counts. |
 | **Stats** | General performance and distribution statistics. | Min/Max/Mean activations, usage frequency. |
-| **SAAQ-readiness** | Assessment of Stochastic Antagonistic Activation Quantization readiness. | Risk heatmaps, quantization boundaries. |
+| **SAAQ-readiness** | Per-block risk/readiness assessment. | `risk_score`, `readiness`, `status` (`"critical"`/`"ok"`), rendered as the risk strip. |
 | **Experts** | Metadata specific to individual expert neurons. | Weights metadata (labels only, no values). |
 
 Sources: [README.md:10-10](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [README.md:72-76](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [REVIEW.md:120-125](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
@@ -118,6 +118,6 @@ Sources: [README.md:10-15](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

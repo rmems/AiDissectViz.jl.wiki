@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-env-setup mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-env-setup mirrored_by=KAI (2026-09-16 refresh) -->
 
 # Environment and Dependency Setup
 
@@ -7,12 +7,12 @@
 
 The following files were used as context for generating this wiki page:
 
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [format/Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/format/Manifest.toml)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [format/Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/format/Manifest.toml)
 </details>
 
 # Environment and Dependency Setup
@@ -27,6 +27,9 @@ The project specifies strict versioning for the Julia runtime and system-level g
 
 ### Julia Versioning
 The environment requires Julia version **1.12**. The specific pinned version in the project manifest is `1.12.6`. In cloud environments (such as Cursor Cloud), the runtime is typically located at `/opt/julia-install/julia-1.12.6/bin/julia` and symlinked to `/usr/local/bin/julia`. Sources: [AGENTS.md:11-13](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [Manifest.toml:3](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml), [format/Manifest.toml:3](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/format/Manifest.toml)
+
+> [!NOTE]
+> **Compatibility vs. pinned runtime.** The *package* declares `julia = "1.11"` compatibility in `Project.toml` — Julia 1.11+ can use the published package. The *development* Manifest pins Julia **1.12.6** as the reproducible dev/runtime image, and CI (`ci.yml`) runs `version: '1.12'`. Do not confuse the two: "Julia 1.12.6 required" describes the dev environment, not the package's supported Julia range.
 
 ### System Dependencies
 For visualization and precomputation, particularly in headless Linux environments, the following system-level libraries are required:
@@ -47,7 +50,6 @@ The project uses the standard Julia Package Manager (`Pkg`) for managing its dep
 | `Graphs` | `1.14.0` | Management of MoE block and expert structures. |
 | `JSON3` | `1.14.3` | High-performance parsing of xai-dissect reports. |
 | `CUDA` | `6.1.0` | Optional GPU acceleration for SM_120 (Blackwell) architectures. |
-| `DataFrames` | - | Tabular data manipulation of report metadata. |
 
 Sources: [Project.toml:7-27](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Project.toml), [Manifest.toml:985-1002](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml), [README.md:103-107](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md)
 
@@ -131,6 +133,6 @@ The XAIDissectViz.jl environment is a strictly versioned Julia 1.12 ecosystem. I
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

@@ -5,17 +5,18 @@
 | | |
 |--|--|
 | **Version** | 0.1.0 |
-| **Tip (main)** | `086f291` |
+| **Tip (main)** | `b9edd6c` |
 | **Julia package** | `XAIDissectViz` |
+| **Julia compat** | 1.11 (`Project.toml`); dev Manifest pins 1.12.6 |
 | **Repo** | https://github.com/rmems/XAIDissect_Viz.jl |
 | **Live wiki** | https://github.com/rmems/XAIDissect_Viz.jl/wiki |
 | **Cubic AI Wiki** | https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl |
 
 ## Attribution
 
-- **Maintained by:** Grok Build: Grok 4.5 (high)
+- **Maintained by:** KAI (2026-09-16 refresh)
 - **Primary outline source:** Cubic AI Wiki — mirrored into this GitHub wiki
-- **Package source of truth:** https://github.com/rmems/XAIDissect_Viz.jl @ `086f291`
+- **Package source of truth:** https://github.com/rmems/XAIDissect_Viz.jl @ `b9edd6c`
 
 ## Start Here
 
@@ -75,13 +76,13 @@ launch_atmosphere(bundle; backend = backend)
 
 ## Sources
 
-- Package: https://github.com/rmems/XAIDissect_Viz.jl @ `086f291`
+- Package: https://github.com/rmems/XAIDissect_Viz.jl @ `b9edd6c`
 - Cubic AI Wiki: https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl
-- Mirrored by: Grok Build: Grok 4.5 (high)
+- Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)
 
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

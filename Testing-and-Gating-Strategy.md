@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-testing mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-testing mirrored_by=KAI (2026-09-16 refresh) -->
 
 # Testing and Gating Strategy
 
@@ -7,12 +7,12 @@
 
 The following files were used as context for generating this wiki page:
 
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
-- [format/Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/format/Manifest.toml)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
+- [format/Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/format/Manifest.toml)
 </details>
 
 # Testing and Gating Strategy
@@ -85,7 +85,7 @@ sequenceDiagram
         Backend->>Backend: Execute CPU Reference
     end
     Backend-->>TestRunner: Return Result
-    Note over TestRunner, Backend: Compare Results (atol < 1e-5)
+    Note over TestRunner, Backend: Compare Results (atol=1e-5)
 ```
 The sequence diagram illustrates how the system dispatches tasks between CPU and GPU backends while maintaining numerical consistency.
 Sources: [REVIEW.md:140-160](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md), [README.md:55-65](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md)
@@ -110,6 +110,16 @@ In addition to functional tests, the project utilizes static analysis and PR gat
 
 Sources: [REVIEW.md:12-25](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md), [format/Manifest.toml:48-55](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/format/Manifest.toml)
 
+## CI/CD Tooling
+
+The repo standardizes three code-quality tools (documented in `AGENTS.md`, RM-71 / #38):
+
+*   **Aqua.jl** — runs inside the test suite (`test/runtests.jl`, `"Code Quality"` testset) as `Aqua.test_all(XAIDissectViz; ambiguities = true, piracies = false, stale_deps = false)`. Ambiguity detection is on; piracy checks are off (the CUDA `@eval` augmentation is intentional, not piracy); stale-dep checks are off because `CUDA`, `GLMakie`, `GraphMakie`, `Graphs`, `Observables`, and `Makie` are loaded lazily via `@eval using` in guarded branches rather than imported at module init.
+*   **JuliaFormatter** — style enforcement via `.JuliaFormatter.toml` (default style, margin 92). `format.yml` runs `JuliaFormatter.format(".")` in a separate `format/` project environment (avoiding dependency conflicts) and fails the workflow on any formatting diff.
+*   **Coverage.jl** — CI runs `Pkg.test(coverage=true)`; the `julia-processcoverage` action produces `lcov.info`, uploaded to Codecov (`fail_ci_if_error: false`).
+
+Sources: [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [test/runtests.jl](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/test/runtests.jl), [format.yml](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/.github/workflows/format.yml)
+
 ## Summary of Constraints
 The gating strategy strictly adheres to a "No-Model-Weights" policy. Tests are prohibited from loading or redistributing Grok-1 weights, and all simulations (Router dynamics) use synthetic input on top of real report metadata.
 
@@ -117,6 +127,6 @@ Sources: [README.md:12-20](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

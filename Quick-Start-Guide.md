@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-quick-start mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-quick-start mirrored_by=KAI (2026-09-16 refresh) -->
 
 # Quick Start Guide
 
@@ -7,11 +7,11 @@
 
 The following files were used as context for generating this wiki page:
 
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
 </details>
 
 # Quick Start Guide
@@ -25,11 +25,11 @@ Sources: [README.md:1-15](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/R
 ## Environment Setup
 
 ### Prerequisites
-The project is built specifically for **Julia 1.12**. The environment is managed via standard Julia Project and Manifest files.
+The project is built for a **Julia 1.12** development environment (pinned 1.12.6 in `Manifest.toml`); package compatibility is **Julia 1.11** (`Project.toml`). The environment is managed via standard Julia Project and Manifest files.
 
 | Dependency | Requirement |
 | :--- | :--- |
-| Julia Version | 1.12.6 (pinned in Manifest.toml) |
+| Julia Version | 1.12.6 (pinned in Manifest.toml; package compat Julia 1.11) |
 | OS Dependencies | `xvfb`, `libgl1`, `mesa-utils` (for GLMakie on headless Linux) |
 | Hardware | CPU (Reference); NVIDIA GPU (Optional for CUDA acceleration) |
 
@@ -142,7 +142,7 @@ For high-performance environments, the following checks confirm hardware compati
 | :--- | :--- |
 | Driver Status | `nvidia-smi` |
 | Julia CUDA Check | `CUDA.functional()` |
-| Kernel Match | `update_activity_field!` (CPU vs CUDA `atol < 1e-5`) |
+| Kernel Match | `update_activity_field!` (CPU vs CUDA `atol=1e-5`) |
 
 Sources: [REVIEW.md:104-118](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md), [REVIEW.md:144-158](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
 
@@ -153,6 +153,6 @@ Sources: [README.md:85-93](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

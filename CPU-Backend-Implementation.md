@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-cpu-backend mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-cpu-backend mirrored_by=KAI (2026-09-16 refresh) -->
 
 # CPU Backend Implementation
 
@@ -7,11 +7,11 @@
 
 The following files were used as context for generating this wiki page:
 
-- [src/backend.jl](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/src/backend.jl)
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
+- [src/backend.jl](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/src/backend.jl)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
 
 </details>
 
@@ -88,7 +88,7 @@ The sequence diagram shows the interaction between the play loop, the precompute
 
 The CPU backend is designed to run with minimal external system dependencies, though visual rendering requires an OpenGL context.
 
-*   **Julia Version:** Requires Julia 1.12, as pinned in the `Manifest.toml`.
+*   **Julia Version:** Requires Julia 1.12 for development (pinned in `Manifest.toml`); package compat is Julia 1.11 (`Project.toml`).
 *   **Headless Operation:** On Linux servers without a monitor, `xvfb-run` is used to provide a virtual X display for `GLMakie` (the visualization engine) even when calculations are performed on the CPU.
 *   **Testing:** The `Pkg.test()` suite runs on the CPU by default. CUDA tests are gracefully skipped if no GPU is detected or if `XAIVIZ_CUDA_AVAILABLE=false` is set in the environment.
 
@@ -115,6 +115,6 @@ Sources: [README.md:42-45](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

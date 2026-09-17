@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-strict-loading mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-strict-loading mirrored_by=KAI (2026-09-16 refresh) -->
 
 # Strict Data Loading Policy
 
@@ -7,11 +7,11 @@
 
 The following files were used as context for generating this wiki page:
 
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
-- [format/Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/format/Manifest.toml)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
+- [format/Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/format/Manifest.toml)
 </details>
 
 # Strict Data Loading Policy
@@ -68,7 +68,7 @@ The project maintains a strict boundary between the visualization tool and the d
 ### System Dependencies and Environment
 The loading policy is supported by a specific Julia environment. The project is a pure Julia package with no external Docker or Python services allowed for data processing.
 
-*   **Julia Version**: Strictly pinned to **1.12.6** to ensure consistent JSON parsing and Gtk/Makie rendering behavior.
+*   **Julia Version**: Package compatibility is **Julia 1.11** (`Project.toml`); the development Manifest pins **1.12.6** for consistent JSON3 parsing and Makie rendering behavior.
 *   **Headless Context**: For environments without a display (CI/CD), precomputation and loading can occur, but visual GUI launch requires `xvfb-run`.
 
 Sources: [AGENTS.md:5-11](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [Manifest.toml:3-5](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml), [format/Manifest.toml:3-5](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/format/Manifest.toml)
@@ -97,6 +97,6 @@ The Strict Data Loading Policy serves as both a technical requirement for struct
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

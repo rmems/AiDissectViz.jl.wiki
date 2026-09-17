@@ -5,9 +5,9 @@ Hub for **XAIDissect_Viz.jl** (package `XAIDissectViz`): Grok-1 MoE Atmosphere �
 | | |
 |--|--|
 | **Repo** | https://github.com/rmems/XAIDissect_Viz.jl |
-| **Package tip** | `086f291` (v0.1.0) |
+| **Package tip** | `b9edd6c` (v0.1.0) |
 | **Cubic AI Wiki** | [https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl](https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) |
-| **Maintained by** | Grok Build: Grok 4.5 (high) |
+| **Maintained by** | KAI (2026-09-16 refresh) |
 
 ## Start here
 
@@ -28,6 +28,6 @@ Visualize **xai-dissect JSON reports** (routing, inventory, stats, SAAQ-readines
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

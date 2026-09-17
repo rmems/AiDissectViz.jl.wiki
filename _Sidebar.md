@@ -33,5 +33,5 @@
 
 ---
 *Cubic AI Wiki*
-*Grok Build: Grok 4.5 (high)*
-*tip `086f291`*
+*KAI (2026-09-16 refresh)*
+*tip `b9edd6c`*

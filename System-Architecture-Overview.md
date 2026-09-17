@@ -1,4 +1,4 @@
-<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-arch-overview mirrored_by=Grok Build: Grok 4.5 (high) -->
+<!-- Cubic wiki source=rmems/XAIDissect_Viz.jl pageRef=page-arch-overview mirrored_by=KAI (2026-09-16 refresh) -->
 
 # System Architecture Overview
 
@@ -7,11 +7,11 @@
 
 The following files were used as context for generating this wiki page:
 
-- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/README.md)
-- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/AGENTS.md)
-- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Project.toml)
-- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/Manifest.toml)
-- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/086f291839bbf0c57f27830428499551b8c060b2/REVIEW.md)
+- [README.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/README.md)
+- [AGENTS.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/AGENTS.md)
+- [Project.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Project.toml)
+- [Manifest.toml](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/Manifest.toml)
+- [REVIEW.md](https://github.com/rmems/XAIDissect_Viz.jl/blob/b9edd6cf28130407ab0df831ba345a672811a6bb/REVIEW.md)
 </details>
 
 # System Architecture Overview
@@ -95,15 +95,15 @@ Sources: [README.md:7-10](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/R
 | `launch_atmosphere(bundle; backend)` | Initializes the GLMakie GUI and starts the visualization loop. |
 | `simulate_router_topk_batch` | Performs cheap batched simulation of entropy and confidence. |
 | `update_activity_field!` | Dispatch wrapper for CPU/CUDA kernels to update the n_blocks × n_experts field. |
-| `get_frame(block, token)` | Retrieves cached state from the `RouterFrameCache`. |
+| `get_frame(cache, block, token_idx)` | Retrieves cached state from the `RouterFrameCache`. |
 
 Sources: [README.md:16-25](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [README.md:46-55](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md)
 
 ## Environment and Dependencies
 
-The project is built as a pure Julia application, specifically requiring **Julia 1.12.6**. It avoids external service dependencies like Node.js, Python, or Docker.
+The project is built as a pure Julia application, with the development runtime pinned to **Julia 1.12.6** (`Manifest.toml`). Package compatibility is **Julia 1.11** (`Project.toml`). It avoids external service dependencies like Node.js, Python, or Docker.
 
-*   **Visual Dependencies**: GLMakie and ModernGL provide the rendering engine. On headless Linux systems, an X display context (via `xvfb-run`) is required for precompilation and GUI execution.
+*   **Visual Dependencies**: `GLMakie`, `Makie`, `GraphMakie`, and `Observables` provide the rendering engine (loaded lazily inside `launch_atmosphere`, so the non-visual API works headlessly). On headless Linux systems, an X display context (via `xvfb-run`) is required for precompilation and GUI execution.
 *   **Mathematical Dependencies**: `Graphs.jl` and `GraphMakie.jl` are used to render the router and expert relationships.
 *   **IO**: `JSON3.jl` manages the parsing of the large XAI reports.
 
@@ -115,6 +115,6 @@ The XAIDissectViz.jl architecture effectively decouples model data from visual s
 
 ---
 
-*Last updated: 2026-08-02*
-*Updated by: Grok Build: Grok 4.5 (high)*
-*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `086f291` (main @ 0.1.0)*
+*Last updated: 2026-09-16*
+*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
+*Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*
