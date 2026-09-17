@@ -77,7 +77,7 @@ sequenceDiagram
     deactivate RFC
     
     loop Animation Loop
-        App->>RFC: get_frame(token)
+        App->>RFC: get_frame(cache, block, token_idx)
         RFC-->>App: Frame Data
         App->>BE: update_activity_field!(A, T)
         Note right of BE: (Decay -> Boost -> Clamp)

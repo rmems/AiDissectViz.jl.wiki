@@ -91,7 +91,7 @@ sequenceDiagram
     participant C as RouterFrameCache
     participant B as Backend (CPU/CUDA)
     
-    P->>C: get_frame(token)
+    P->>C: get_frame(cache, block, token_idx)
     C-->>P: Top-K Indices
     P->>B: update_activity_field!(activity_field, top_k)
     activate B

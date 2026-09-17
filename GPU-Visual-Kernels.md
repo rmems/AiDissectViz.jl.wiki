@@ -85,7 +85,7 @@ sequenceDiagram
     App->>Cache: build_frame_cache(n_tokens)
     Note over Cache: Precompute top-k & entropy
     Loop Animation Loop
-        App->>Cache: get_frame(token_idx)
+        App->>Cache: get_frame(cache, block, token_idx)
         Cache-->>App: topk_matrix
         App->>GPU: update_activity_field!(activity_gpu, topk_gpu)
         Note right of GPU: Decay -> Boost -> Clamp
