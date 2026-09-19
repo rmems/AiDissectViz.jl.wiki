@@ -1,5 +1,7 @@
 # XAIDissect_Viz.jl
 
+[![DeepWiki](https://deepwiki.com/badge.svg)](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/XAIDissect_Viz.jl?branch=main)
+
 **Grok-1 MoE Atmosphere** — interactive visualization of xai-dissect reports for the 64-block, 8-expert Grok-1 Mixture-of-Experts architecture.
 
 | | |
