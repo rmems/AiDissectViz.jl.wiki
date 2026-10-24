@@ -65,7 +65,7 @@ Sources: [AGENTS.md:5-7](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AG
 
 | Category | Requirement / Constraint |
 | :--- | :--- |
-| **Julia Version** | Compat Julia **1.11** (`Project.toml`); dev runtime pinned to **1.12.6** (`Manifest.toml`), CI uses Julia 1.12. |
+| **Julia Version** | Compat Julia **1.12** (`Project.toml`); dev runtime pinned to **1.12.6** (`Manifest.toml`), CI uses Julia 1.12. |
 | **Excluded Tech** | No Node.js, Python, or Docker services. |
 | **System Deps** | `xvfb`, `libgl1`, `mesa-utils` (for headless environments). |
 | **GUI Context** | Requires an X display or `xvfb-run` for `GLMakie` precompilation. |

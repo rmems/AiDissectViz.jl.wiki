@@ -92,7 +92,7 @@ Sources: [README.md:70-75](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ## Technical Environment and Dependencies
 
-The project is strictly Julia-based. The development runtime pins **Julia 1.12.6** (`Manifest.toml`); package compatibility is **Julia 1.11** (`Project.toml`). It does not use Node.js, Python, or Docker.
+The project is strictly Julia-based. The development runtime pins **Julia 1.12.6** (`Manifest.toml`); package compatibility is **Julia 1.12** (`Project.toml`). It does not use Node.js, Python, or Docker.
 
 ### Project Dependencies
 The system leverages the Julia ecosystem for visualization and graph theory.

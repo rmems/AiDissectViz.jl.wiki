@@ -25,11 +25,11 @@ Sources: [README.md:1-15](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/R
 ## Environment Setup
 
 ### Prerequisites
-The project is built for a **Julia 1.12** development environment (pinned 1.12.6 in `Manifest.toml`); package compatibility is **Julia 1.11** (`Project.toml`). The environment is managed via standard Julia Project and Manifest files.
+The project is built for a **Julia 1.12** development environment (pinned 1.12.6 in `Manifest.toml`); package compatibility is **Julia 1.12** (`Project.toml`). The environment is managed via standard Julia Project and Manifest files.
 
 | Dependency | Requirement |
 | :--- | :--- |
-| Julia Version | 1.12.6 (pinned in Manifest.toml; package compat Julia 1.11) |
+| Julia Version | 1.12.6 (pinned in Manifest.toml; package compat Julia 1.12) |
 | OS Dependencies | `xvfb`, `libgl1`, `mesa-utils` (for GLMakie on headless Linux) |
 | Hardware | CPU (Reference); NVIDIA GPU (Optional for CUDA acceleration) |
 

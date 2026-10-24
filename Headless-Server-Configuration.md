@@ -59,7 +59,7 @@ Specific system-level libraries are required to support the headless execution o
 | `xvfb` | Virtual X server for headless display context | Required for Precompile/GUI |
 | `libgl1` | OpenGL vendor-neutral dispatch library | Required for Graphics |
 | `mesa-utils` | Mesa GL utilities for software rendering | Required for Headless GL |
-| `Julia 1.12.6` | Pinned dev runtime version in `Manifest.toml` (package compat Julia 1.11) | Mandatory |
+| `Julia 1.12.6` | Pinned dev runtime version in `Manifest.toml` (package compat Julia 1.12) | Mandatory |
 | `NVIDIA Drivers` | Required for Blackwell SM_120 acceleration | Optional (Fallback to CPU) |
 
 Sources: [AGENTS.md:9-11, 29-31](), [Manifest.toml:4](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml)

@@ -29,7 +29,7 @@ The project specifies strict versioning for the Julia runtime and system-level g
 The environment requires Julia version **1.12**. The specific pinned version in the project manifest is `1.12.6`. In cloud environments (such as Cursor Cloud), the runtime is typically located at `/opt/julia-install/julia-1.12.6/bin/julia` and symlinked to `/usr/local/bin/julia`. Sources: [AGENTS.md:11-13](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [Manifest.toml:3](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml), [format/Manifest.toml:3](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/format/Manifest.toml)
 
 > [!NOTE]
-> **Compatibility vs. pinned runtime.** The *package* declares `julia = "1.11"` compatibility in `Project.toml` — Julia 1.11+ can use the published package. The *development* Manifest pins Julia **1.12.6** as the reproducible dev/runtime image, and CI (`ci.yml`) runs `version: '1.12'`. Do not confuse the two: "Julia 1.12.6 required" describes the dev environment, not the package's supported Julia range.
+> **Compatibility vs. pinned runtime.** The *package* declares `julia = "1.12"` compatibility in `Project.toml` (raised from 1.11 in [#50](https://github.com/rmems/XAIDissect_Viz.jl/pull/50), `44d781f`), so Julia 1.11 can no longer resolve it. The *development* Manifest pins Julia **1.12.6** as the reproducible dev/runtime image, and CI (`ci.yml`) runs `version: '1.12'`. Do not confuse the two: "Julia 1.12.6 required" describes the dev environment, not the package's supported Julia range.
 
 ### System Dependencies
 For visualization and precomputation, particularly in headless Linux environments, the following system-level libraries are required:

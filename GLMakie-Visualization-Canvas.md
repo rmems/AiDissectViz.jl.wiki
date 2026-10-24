@@ -48,7 +48,7 @@ Running the interactive GUI (`launch_atmosphere`) on headless Linux environments
 
 | Requirement | Description | Source |
 | :--- | :--- | :--- |
-| Julia Version | 1.12.6 (dev pin in Manifest.toml; package compat Julia 1.11) | [AGENTS.md:12-14](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md) |
+| Julia Version | 1.12.6 (dev pin in Manifest.toml; package compat Julia 1.12) | [AGENTS.md:12-14](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md) |
 | OS Deps | `xvfb`, `libgl1`, `mesa-utils` | [AGENTS.md:29-31](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md) |
 | Display | X display context or `xvfb-run` | [AGENTS.md:21-27](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md) |
 

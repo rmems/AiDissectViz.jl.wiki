@@ -101,7 +101,7 @@ Sources: [README.md:16-25](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ## Environment and Dependencies
 
-The project is built as a pure Julia application, with the development runtime pinned to **Julia 1.12.6** (`Manifest.toml`). Package compatibility is **Julia 1.11** (`Project.toml`). It avoids external service dependencies like Node.js, Python, or Docker.
+The project is built as a pure Julia application, with the development runtime pinned to **Julia 1.12.6** (`Manifest.toml`). Package compatibility is **Julia 1.12** (`Project.toml`). It avoids external service dependencies like Node.js, Python, or Docker.
 
 *   **Visual Dependencies**: `GLMakie`, `Makie`, `GraphMakie`, and `Observables` provide the rendering engine (loaded lazily inside `launch_atmosphere`, so the non-visual API works headlessly). On headless Linux systems, an X display context (via `xvfb-run`) is required for precompilation and GUI execution.
 *   **Mathematical Dependencies**: `Graphs.jl` and `GraphMakie.jl` are used to render the router and expert relationships.

@@ -124,7 +124,7 @@ The simulation environment is strictly constrained to ensure stability across di
 
 | Requirement | Value / Detail |
 | :--- | :--- |
-| Julia Version | 1.12.x (pinned to 1.12.6 in Manifest; package compat Julia 1.11) |
+| Julia Version | 1.12.x (pinned to 1.12.6 in Manifest; package compat Julia 1.12) |
 | System Dependencies | `xvfb`, `libgl1`, `mesa-utils` (for headless GLMakie) |
 | Graphics Backend | OpenGL (via GLMakie) |
 | GPU Architecture | NVIDIA Blackwell (SM 12.0) supported via `sm_120` |

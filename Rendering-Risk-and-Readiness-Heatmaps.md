@@ -126,7 +126,7 @@ launch_atmosphere(bundle; backend = backend)
 Sources: [README.md:20-25](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [REVIEW.md:95-99](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
 
 ## Technical Constraints & Dependencies
-*   **Julia Version:** Package compat **Julia 1.11** (`Project.toml`); dev runtime pinned to **1.12.6** (`Manifest.toml`).
+*   **Julia Version:** Package compat **Julia 1.12** (`Project.toml`); dev runtime pinned to **1.12.6** (`Manifest.toml`).
 *   **Headless Rendering:** On Linux servers, `xvfb-run` is required for GLMakie precompilation and visual execution.
 *   **GPU Architecture:** CUDA kernels are validated for NVIDIA Blackwell (SM 12.0) but require standard `CUDA.jl` infrastructure.
 *   **Memory Safety:** The application does not load Grok-1 weights, preventing high VRAM usage associated with large language models.

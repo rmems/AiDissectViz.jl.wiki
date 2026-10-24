@@ -105,7 +105,7 @@ Sources: [README.md:60-70](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 The architecture mapping is built as a pure Julia project with specific runtime requirements to support the GLMakie-based interactive GUI.
 
 ### Software Stack
-*   **Julia Version:** 1.12.6 (dev pin in Manifest; package compat Julia 1.11).
+*   **Julia Version:** 1.12.6 (dev pin in Manifest; package compat Julia 1.12).
 *   **Graphics:** GLMakie requires an X display context (or `xvfb` for headless environments).
 *   **GPU Acceleration:** Optional support for NVIDIA Blackwell (SM 12.0) architectures via `CUDA.jl`.
 

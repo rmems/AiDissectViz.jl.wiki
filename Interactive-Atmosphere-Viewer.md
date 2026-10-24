@@ -106,7 +106,7 @@ The viewer has strict system requirements due to its reliance on `GLMakie` and s
 
 | Requirement | Value / Detail |
 | :--- | :--- |
-| Julia Version | **1.12** (pinned to 1.12.6 in `Manifest.toml`; package compat Julia 1.11) |
+| Julia Version | **1.12** (pinned to 1.12.6 in `Manifest.toml`; package compat Julia 1.12) |
 | Linux Display | `xvfb-run` required for headless precompilation or launch |
 | Graphics API | OpenGL (via `GLMakie`) |
 | Optional GPU | Blackwell SM 12.0+ recommended for CUDA path |

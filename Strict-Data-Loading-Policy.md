@@ -68,7 +68,7 @@ The project maintains a strict boundary between the visualization tool and the d
 ### System Dependencies and Environment
 The loading policy is supported by a specific Julia environment. The project is a pure Julia package with no external Docker or Python services allowed for data processing.
 
-*   **Julia Version**: Package compatibility is **Julia 1.11** (`Project.toml`); the development Manifest pins **1.12.6** for consistent JSON3 parsing and Makie rendering behavior.
+*   **Julia Version**: Package compatibility is **Julia 1.12** (`Project.toml`); the development Manifest pins **1.12.6** for consistent JSON3 parsing and Makie rendering behavior.
 *   **Headless Context**: For environments without a display (CI/CD), precomputation and loading can occur, but visual GUI launch requires `xvfb-run`.
 
 Sources: [AGENTS.md:5-11](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [Manifest.toml:3-5](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml), [format/Manifest.toml:3-5](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/format/Manifest.toml)

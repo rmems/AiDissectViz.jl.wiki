@@ -1,3 +1,5 @@
+![XAIDissect_Viz.jl banner](images/banner.jpg)
+
 # XAIDissect_Viz.jl
 
 [![DeepWiki](https://deepwiki.com/badge.svg)](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/XAIDissect_Viz.jl?branch=main)
@@ -7,12 +9,17 @@
 | | |
 |--|--|
 | **Version** | 0.1.0 |
-| **Tip (main)** | `b9edd6c` |
+| **Tip (main)** | `44d781f` (2026-10-23, #50) |
+| **License** | MIT OR Apache-2.0 (`LICENSE`, `LICENSE-MIT`, `LICENSE-APACHE`; `license` field in `Project.toml`) |
 | **Julia package** | `XAIDissectViz` |
-| **Julia compat** | 1.11 (`Project.toml`); dev Manifest pins 1.12.6 |
+| **Julia compat** | 1.12 (`Project.toml`, since [#50](https://github.com/rmems/XAIDissect_Viz.jl/pull/50)); dev Manifest pins 1.12.6 |
 | **Repo** | https://github.com/rmems/XAIDissect_Viz.jl |
 | **Live wiki** | https://github.com/rmems/XAIDissect_Viz.jl/wiki |
 | **Cubic AI Wiki** | https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl |
+
+## License
+
+Dual-licensed MIT OR Apache-2.0 at your option, added in [#50](https://github.com/rmems/XAIDissect_Viz.jl/pull/50) (`44d781f`): `LICENSE` holds the dual-license notice, with full texts in `LICENSE-MIT` and `LICENSE-APACHE`, and `Project.toml` now carries `license = "MIT OR Apache-2.0"` and lists Raul Cardenas Montoya as author. The project never vendors model weights, CUDA binaries, or other proprietary artifacts.
 
 ## Attribution
 

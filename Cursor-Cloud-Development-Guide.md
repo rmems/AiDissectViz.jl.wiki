@@ -20,9 +20,15 @@ The following files were used as context for generating this wiki page:
 
 This guide provides technical specifications and instructions for developing within the **XAIDissectViz.jl** environment on Cursor Cloud. XAIDissectViz.jl is a pure Julia package designed to visualize `xai-dissect` JSON reports for the Grok-1 Mixture-of-Experts (MoE) architecture, which consists of 64 blocks and 8 experts.
 
-The development environment is strictly confined to Julia (dev runtime 1.12.6; package compat 1.11) and does not utilize Node.js, Python, or Docker services. The system supports both CPU and CUDA-accelerated backends for simulating router dynamics and visual activity fields based on real report metadata.
+The development environment is strictly confined to Julia (dev runtime 1.12.6; package compat 1.12) and does not utilize Node.js, Python, or Docker services. The system supports both CPU and CUDA-accelerated backends for simulating router dynamics and visual activity fields based on real report metadata.
 
 Sources: [AGENTS.md:5-7](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [README.md:5-8](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md)
+
+## Cursor Cloud Agent environment
+
+Since [#46](https://github.com/rmems/XAIDissect_Viz.jl/pull/46) (`8ab8ace`) the repo ships `.cursor/environment.json`, whose `install` step runs `bash .cursor/install.sh` from the repo root on every build. The script is idempotent and CPU-only (cloud agents have no GPU). It installs the apt packages `xvfb`, `libgl1`, `mesa-utils`, `curl`, `ca-certificates`, and `xauth`, installs Julia 1.12.6 through juliaup (matching `ci.yml`), and runs `Pkg.instantiate()` and `Pkg.precompile()` under `xvfb-run`. Tools are exposed to later shells through `/etc/profile.d` and `/usr/local/bin` links. It stops after the dependency prebuild and does not run tests.
+
+Sources: [.cursor/environment.json](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/.cursor/environment.json), [.cursor/install.sh](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/.cursor/install.sh)
 
 ## Environment Specifications
 
