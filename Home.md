@@ -1,6 +1,8 @@
-![XAIDissect_Viz.jl banner](images/banner.jpg)
-
 # AiDissectViz.jl
+
+![A wall of crystalline expert tiles and a sweeping translucent activation heatmap](assets/wiki-cover.png)
+
+*Wiki cover illustration by Codex (OpenAI).*
 
 [![DeepWiki](https://deepwiki.com/badge.svg)](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/XAIDissect_Viz.jl?branch=main)
 
