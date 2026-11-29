@@ -65,7 +65,7 @@ Sources: [AGENTS.md:5-7](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AG
 
 | Category | Requirement / Constraint |
 | :--- | :--- |
-| **Julia Version** | Compat Julia **1.12** (`Project.toml`); dev runtime pinned to **1.12.6** (`Manifest.toml`), CI uses Julia 1.12. |
+| **Julia Version** | Compat Julia **1.13** (`Project.toml`); dev runtime pinned to **1.13.2** (`Manifest.toml`), CI uses Julia 1.13.2. |
 | **Excluded Tech** | No Node.js, Python, or Docker services. |
 | **System Deps** | `xvfb`, `libgl1`, `mesa-utils` (for headless environments). |
 | **GUI Context** | Requires an X display or `xvfb-run` for `GLMakie` precompilation. |
@@ -109,5 +109,4 @@ Sources: [README.md:5-17](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/R
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

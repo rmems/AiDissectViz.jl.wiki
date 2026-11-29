@@ -106,7 +106,7 @@ The viewer has strict system requirements due to its reliance on `GLMakie` and s
 
 | Requirement | Value / Detail |
 | :--- | :--- |
-| Julia Version | **1.12** (pinned to 1.12.6 in `Manifest.toml`; package compat Julia 1.12) |
+| Julia Version | **1.13** (pinned to 1.13.2 in `Manifest.toml`; package compat Julia 1.13) |
 | Linux Display | `xvfb-run` required for headless precompilation or launch |
 | Graphics API | OpenGL (via `GLMakie`) |
 | Optional GPU | Blackwell SM 12.0+ recommended for CUDA path |
@@ -131,5 +131,4 @@ Sources: [README.md:12-14](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

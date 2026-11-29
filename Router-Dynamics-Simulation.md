@@ -124,7 +124,7 @@ The simulation environment is strictly constrained to ensure stability across di
 
 | Requirement | Value / Detail |
 | :--- | :--- |
-| Julia Version | 1.12.x (pinned to 1.12.6 in Manifest; package compat Julia 1.12) |
+| Julia Version | 1.13 (pinned to 1.13.2 in Manifest; package compat Julia 1.13) |
 | System Dependencies | `xvfb`, `libgl1`, `mesa-utils` (for headless GLMakie) |
 | Graphics Backend | OpenGL (via GLMakie) |
 | GPU Architecture | NVIDIA Blackwell (SM 12.0) supported via `sm_120` |
@@ -140,5 +140,4 @@ Sources: [README.md:46-52](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

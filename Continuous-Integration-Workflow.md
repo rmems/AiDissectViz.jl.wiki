@@ -27,7 +27,7 @@ Sources: [AGENTS.md:21-25](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ## CI Architecture and Environment
 
-The test job picks its runner by event: `pull_request` runs (including forks) use GitHub-hosted `ubuntu-latest`, while push and manual-dispatch runs (which require write access) are routed to the project's `self-hosted` runner, so untrusted fork code never reaches the self-hosted machine. The separate `format.yml` workflow always runs on `ubuntu-latest`. CI is configured to use Julia version 1.12.6, as pinned in the project manifest. The environment is strictly "pure Julia," explicitly avoiding the installation of Node.js, Python, or Docker services.
+The test job picks its runner by event: `pull_request` runs (including forks) use GitHub-hosted `ubuntu-latest`, while push and manual-dispatch runs (which require write access) are routed to the project's `self-hosted` runner, so untrusted fork code never reaches the self-hosted machine. The separate `format.yml` workflow always runs on `ubuntu-latest`. CI is configured to use Julia version 1.13.2, as pinned in the project manifest. The environment is strictly "pure Julia," explicitly avoiding the installation of Node.js, Python, or Docker services.
 
 Sources: [AGENTS.md:9-11](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [AGENTS.md:43-44](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [REVIEW.md:61](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
 
@@ -122,9 +122,6 @@ The XAIDissectViz.jl CI workflow ensures that the visualization engine remains r
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*
 
 ---
-
-*Last updated: October 14, 2026 · Updated by: Wiki Keeper (Grok Bot) · Code reference: `af31e2a` (main)*

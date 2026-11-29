@@ -25,11 +25,11 @@ Sources: [README.md:1-15](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/R
 ## Environment Setup
 
 ### Prerequisites
-The project is built for a **Julia 1.12** development environment (pinned 1.12.6 in `Manifest.toml`); package compatibility is **Julia 1.12** (`Project.toml`). The environment is managed via standard Julia Project and Manifest files.
+The project is built for a **Julia 1.13** development environment (pinned 1.13.2 in `Manifest.toml`); package compatibility is **Julia 1.13** (`Project.toml`). The environment is managed via standard Julia Project and Manifest files.
 
 | Dependency | Requirement |
 | :--- | :--- |
-| Julia Version | 1.12.6 (pinned in Manifest.toml; package compat Julia 1.12) |
+| Julia Version | 1.13.2 (pinned in Manifest.toml; package compat Julia 1.13) |
 | OS Dependencies | `xvfb`, `libgl1`, `mesa-utils` (for GLMakie on headless Linux) |
 | Hardware | CPU (Reference); NVIDIA GPU (Optional for CUDA acceleration) |
 
@@ -147,12 +147,11 @@ For high-performance environments, the following checks confirm hardware compati
 Sources: [REVIEW.md:104-118](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md), [REVIEW.md:144-158](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
 
 ## Summary
-The XAIDissectViz.jl Quick Start involves pinning the Julia version to 1.12.6, installing system-level OpenGL dependencies, and pointing the package to a valid directory of `xai-dissect` JSON reports. The system provides a seamless transition between CPU and CUDA backends to visualize the 64-block Grok-1 architecture through an interactive GLMakie interface.
+The XAIDissectViz.jl Quick Start involves pinning the Julia version to 1.13.2, installing system-level OpenGL dependencies, and pointing the package to a valid directory of `xai-dissect` JSON reports. The system provides a seamless transition between CPU and CUDA backends to visualize the 64-block Grok-1 architecture through an interactive GLMakie interface.
 
 Sources: [README.md:85-93](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [AGENTS.md:45-50](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md)
 
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

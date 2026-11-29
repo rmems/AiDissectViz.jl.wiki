@@ -17,7 +17,7 @@ The following files were used as context for generating this wiki page:
 
 # Environment and Dependency Setup
 
-The XAIDissectViz.jl environment is a pure Julia 1.12 development context designed for visualizing xai-dissect JSON reports. The project architecture explicitly excludes Node.js, Python, or Docker services, relying entirely on the Julia ecosystem for data processing and interactive visualization. Sources: [AGENTS.md:7-9](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [README.md:9-11](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md)
+The XAIDissectViz.jl environment is a pure Julia 1.13 development context designed for visualizing xai-dissect JSON reports. The project architecture explicitly excludes Node.js, Python, or Docker services, relying entirely on the Julia ecosystem for data processing and interactive visualization. Sources: [AGENTS.md:7-9](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [README.md:9-11](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md)
 
 The setup supports two primary execution paths: a canonical CPU path for general development and a CUDA-accelerated path for GPU-intensive router simulations and visual kernel operations. The environment is managed through standard Julia `Project.toml` and pinned `Manifest.toml` files to ensure reproducible builds across local and CI environments. Sources: [README.md:14-15](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [REVIEW.md:120-123](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
 
@@ -26,10 +26,10 @@ The setup supports two primary execution paths: a canonical CPU path for general
 The project specifies strict versioning for the Julia runtime and system-level graphics dependencies.
 
 ### Julia Versioning
-The environment requires Julia version **1.12**. The specific pinned version in the project manifest is `1.12.6`. In cloud environments (such as Cursor Cloud), the runtime is typically located at `/opt/julia-install/julia-1.12.6/bin/julia` and symlinked to `/usr/local/bin/julia`. Sources: [AGENTS.md:11-13](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [Manifest.toml:3](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml), [format/Manifest.toml:3](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/format/Manifest.toml)
+Use Julia 1.13 or newer for package compatibility. The primary development manifest pins Julia 1.13.2. For Cursor Cloud, follow the repository installer.
 
 > [!NOTE]
-> **Compatibility vs. pinned runtime.** The *package* declares `julia = "1.12"` compatibility in `Project.toml` (raised from 1.11 in [#50](https://github.com/rmems/XAIDissect_Viz.jl/pull/50), `44d781f`), so Julia 1.11 can no longer resolve it. The *development* Manifest pins Julia **1.12.6** as the reproducible dev/runtime image, and CI (`ci.yml`) runs `version: '1.12'`. Do not confuse the two: "Julia 1.12.6 required" describes the dev environment, not the package's supported Julia range.
+> **Compatibility and tooling.** `Project.toml` declares Julia 1.13 compatibility. The main development manifest and CI use Julia 1.13.2.
 
 ### System Dependencies
 For visualization and precomputation, particularly in headless Linux environments, the following system-level libraries are required:
@@ -129,10 +129,15 @@ The environment provides two modes for testing: local development and headless C
 Sources: [AGENTS.md:37](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [REVIEW.md:73-77](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md), [REVIEW.md:92-98](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
 
 ### Summary
-The XAIDissectViz.jl environment is a strictly versioned Julia 1.12 ecosystem. It leverages `GLMakie` for visualization, requiring an X display context (or `xvfb` emulation) for precompilation and GUI execution. The architecture supports optional CUDA acceleration, specifically targeting NVIDIA Blackwell SM_120 hardware, while maintaining a default CPU fallback for accessibility and CI stability. Sources: [AGENTS.md:40-43](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [README.md:51-54](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [REVIEW.md:105-110](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
+The XAIDissectViz.jl environment is a strictly versioned Julia 1.13 ecosystem. It leverages `GLMakie` for visualization, requiring an X display context (or `xvfb` emulation) for precompilation and GUI execution. The architecture supports optional CUDA acceleration, specifically targeting NVIDIA Blackwell SM_120 hardware, while maintaining a default CPU fallback for accessibility and CI stability. Sources: [AGENTS.md:40-43](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [README.md:51-54](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [REVIEW.md:105-110](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/REVIEW.md)
 
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*
+
+## Toolchain references
+
+The Julia module remains `XAIDissectViz`. The GitHub repository is `rmems/AiDissectViz.jl`. Package compatibility starts at Julia 1.13, and the main manifest, CI test job, and Cursor install script use 1.13.2.
+
+[Project compatibility](https://github.com/rmems/AiDissectViz.jl/blob/e9637608e8601b078f3b218a5ed7b1e5cd3d8237/Project.toml) | [Manifest](https://github.com/rmems/AiDissectViz.jl/blob/e9637608e8601b078f3b218a5ed7b1e5cd3d8237/Manifest.toml) | [CI](https://github.com/rmems/AiDissectViz.jl/blob/e9637608e8601b078f3b218a5ed7b1e5cd3d8237/.github/workflows/ci.yml) | [Cloud installer](https://github.com/rmems/AiDissectViz.jl/blob/e9637608e8601b078f3b218a5ed7b1e5cd3d8237/.cursor/install.sh)

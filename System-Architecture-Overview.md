@@ -101,7 +101,7 @@ Sources: [README.md:16-25](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ## Environment and Dependencies
 
-The project is built as a pure Julia application, with the development runtime pinned to **Julia 1.12.6** (`Manifest.toml`). Package compatibility is **Julia 1.12** (`Project.toml`). It avoids external service dependencies like Node.js, Python, or Docker.
+The project is built as a pure Julia application, with the development runtime pinned to **Julia 1.13.2** (`Manifest.toml`). Package compatibility is **Julia 1.13** (`Project.toml`). It avoids external service dependencies like Node.js, Python, or Docker.
 
 *   **Visual Dependencies**: `GLMakie`, `Makie`, `GraphMakie`, and `Observables` provide the rendering engine (loaded lazily inside `launch_atmosphere`, so the non-visual API works headlessly). On headless Linux systems, an X display context (via `xvfb-run`) is required for precompilation and GUI execution.
 *   **Mathematical Dependencies**: `Graphs.jl` and `GraphMakie.jl` are used to render the router and expert relationships.
@@ -116,9 +116,6 @@ The XAIDissectViz.jl architecture effectively decouples model data from visual s
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*
 
 ---
-
-*Last updated: October 14, 2026 · Updated by: Wiki Keeper (Grok Bot) · Code reference: `af31e2a` (main)*

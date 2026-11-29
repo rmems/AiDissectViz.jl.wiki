@@ -119,7 +119,7 @@ Sources: [README.md:47-63](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 The visualization relies on specific Julia and system-level configurations to function correctly, particularly in headless environments.
 
-- **Julia Version**: 1.12.x is required as pinned in the `Manifest.toml`.
+- **Julia Version**: 1.13 is required as pinned in the `Manifest.toml`.
 - **Display Context**: `GLMakie` requires an X display. On headless Linux, `xvfb-run` must be used to provide a virtual display context for precompilation and rendering.
 - **GPU Targets**: CUDA acceleration is optimized for NVIDIA architectures, including support and validation for Blackwell (SM 12.0) GPUs.
 
@@ -144,5 +144,4 @@ The customization of visuals and metrics in XAIDissect_Viz.jl provides a bridge 
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

@@ -36,7 +36,7 @@ flowchart TD
         GL[libgl1 / Mesa-utils]
     end
 
-    subgraph Julia_Runtime[Julia 1.12.6]
+    subgraph Julia_Runtime[Julia 1.13.2]
         Pkg[Pkg.instantiate / Pkg.precompile]
         XAIViz[XAIDissectViz.jl]
     end
@@ -59,7 +59,7 @@ Specific system-level libraries are required to support the headless execution o
 | `xvfb` | Virtual X server for headless display context | Required for Precompile/GUI |
 | `libgl1` | OpenGL vendor-neutral dispatch library | Required for Graphics |
 | `mesa-utils` | Mesa GL utilities for software rendering | Required for Headless GL |
-| `Julia 1.12.6` | Pinned dev runtime version in `Manifest.toml` (package compat Julia 1.12) | Mandatory |
+| `Julia 1.13.2` | Pinned dev runtime version in `Manifest.toml` (package compat Julia 1.13) | Mandatory |
 | `NVIDIA Drivers` | Required for Blackwell SM_120 acceleration | Optional (Fallback to CPU) |
 
 Sources: [AGENTS.md:9-11, 29-31](), [Manifest.toml:4](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml)
@@ -138,5 +138,4 @@ Sources: [AGENTS.md:57-61](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

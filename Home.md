@@ -1,6 +1,6 @@
 ![XAIDissect_Viz.jl banner](images/banner.jpg)
 
-# XAIDissect_Viz.jl
+# AiDissectViz.jl
 
 [![DeepWiki](https://deepwiki.com/badge.svg)](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/XAIDissect_Viz.jl?branch=main)
 
@@ -9,10 +9,10 @@
 | | |
 |--|--|
 | **Version** | 0.1.0 |
-| **Tip (main)** | `44d781f` (2026-10-23, #50) |
+| **Original overview revision** | `44d781f` (2026-10-23, #50) |
 | **License** | MIT OR Apache-2.0 (`LICENSE`, `LICENSE-MIT`, `LICENSE-APACHE`; `license` field in `Project.toml`) |
 | **Julia package** | `XAIDissectViz` |
-| **Julia compat** | 1.12 (`Project.toml`, since [#50](https://github.com/rmems/XAIDissect_Viz.jl/pull/50)); dev Manifest pins 1.12.6 |
+| **Julia** | Package compat starts at 1.13. Development and CI use 1.13.2. |
 | **Repo** | https://github.com/rmems/XAIDissect_Viz.jl |
 | **Live wiki** | https://github.com/rmems/XAIDissect_Viz.jl/wiki |
 | **Cubic AI Wiki** | https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl |
@@ -87,11 +87,14 @@ launch_atmosphere(bundle; backend = backend)
 
 - Package: https://github.com/rmems/XAIDissect_Viz.jl @ `b9edd6c`
 - Cubic AI Wiki: https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl
-- Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)
-
 
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*
+
+## Refresh references
+
+- Wiki updates by Codex (OpenAI).
+- [Source revision checked](https://github.com/rmems/AiDissectViz.jl/tree/e9637608e8601b078f3b218a5ed7b1e5cd3d8237).
+- [Devin DeepWiki](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/XAIDissect_Viz.jl?branch=main) under the former repository name.

@@ -20,13 +20,13 @@ The following files were used as context for generating this wiki page:
 
 This guide provides technical specifications and instructions for developing within the **XAIDissectViz.jl** environment on Cursor Cloud. XAIDissectViz.jl is a pure Julia package designed to visualize `xai-dissect` JSON reports for the Grok-1 Mixture-of-Experts (MoE) architecture, which consists of 64 blocks and 8 experts.
 
-The development environment is strictly confined to Julia (dev runtime 1.12.6; package compat 1.12) and does not utilize Node.js, Python, or Docker services. The system supports both CPU and CUDA-accelerated backends for simulating router dynamics and visual activity fields based on real report metadata.
+The development environment is strictly confined to Julia (dev runtime 1.13.2; package compat 1.13) and does not utilize Node.js, Python, or Docker services. The system supports both CPU and CUDA-accelerated backends for simulating router dynamics and visual activity fields based on real report metadata.
 
 Sources: [AGENTS.md:5-7](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [README.md:5-8](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md)
 
 ## Cursor Cloud Agent environment
 
-Since [#46](https://github.com/rmems/XAIDissect_Viz.jl/pull/46) (`8ab8ace`) the repo ships `.cursor/environment.json`, whose `install` step runs `bash .cursor/install.sh` from the repo root on every build. The script is idempotent and CPU-only (cloud agents have no GPU). It installs the apt packages `xvfb`, `libgl1`, `mesa-utils`, `curl`, `ca-certificates`, and `xauth`, installs Julia 1.12.6 through juliaup (matching `ci.yml`), and runs `Pkg.instantiate()` and `Pkg.precompile()` under `xvfb-run`. Tools are exposed to later shells through `/etc/profile.d` and `/usr/local/bin` links. It stops after the dependency prebuild and does not run tests.
+Since [#46](https://github.com/rmems/XAIDissect_Viz.jl/pull/46) (`8ab8ace`) the repo ships `.cursor/environment.json`, whose `install` step runs `bash .cursor/install.sh` from the repo root on every build. The script is idempotent and CPU-only (cloud agents have no GPU). It installs the apt packages `xvfb`, `libgl1`, `mesa-utils`, `curl`, `ca-certificates`, and `xauth`, installs Julia 1.13.2 through juliaup (matching `ci.yml`), and runs `Pkg.instantiate()` and `Pkg.precompile()` under `xvfb-run`. Tools are exposed to later shells through `/etc/profile.d` and `/usr/local/bin` links. It stops after the dependency prebuild and does not run tests.
 
 Sources: [.cursor/environment.json](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/.cursor/environment.json), [.cursor/install.sh](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/.cursor/install.sh)
 
@@ -35,7 +35,7 @@ Sources: [.cursor/environment.json](https://github.com/rmems/XAIDissect_Viz.jl/b
 The project relies on a specific Julia runtime and system-level dependencies to handle graphical precompilation and hardware acceleration.
 
 ### Julia Runtime
-The environment is pinned to Julia **1.12.6**. The runtime is located at `/opt/julia-install/julia-1.12.6/bin/julia` and is symlinked to `/usr/local/bin/julia`. Modification of the pinned version in `Manifest.toml` is prohibited.
+The environment is pinned to Julia **1.13.2**. The installer selects the Juliaup channel and adds its bin directory to PATH. Modification of the pinned version in `Manifest.toml` is prohibited.
 
 Sources: [AGENTS.md:11-13](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [AGENTS.md:52](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/AGENTS.md), [Manifest.toml:3](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/Manifest.toml)
 
@@ -146,7 +146,7 @@ Sources: [AGENTS.md:29-31](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 ## Boundaries and Constraints
 
 1.  **Pure Julia**: No Node.js, Python, or Docker services are allowed.
-2.  **Version Lock**: Do not modify the pinned Julia version (1.12.6).
+2.  **Version Lock**: Do not modify the pinned Julia version (1.13.2).
 3.  **Display Context**: Interactive GUI commands (`launch_atmosphere`) MUST run within an X display or via `xvfb-run`.
 4.  **No Weight Redistribution**: The project does not load, vendor, or redistribute Grok-1 model weights or NVIDIA CUDA binaries.
 
@@ -158,5 +158,4 @@ The Cursor Cloud environment for XAIDissectViz.jl is a specialized Julia-only se
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

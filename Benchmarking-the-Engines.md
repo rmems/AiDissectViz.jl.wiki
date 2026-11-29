@@ -25,7 +25,7 @@ The benchmarking system ensures that the synthetic router dynamics—specificall
 Sources: [README.md:47-51](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/README.md), [examples/bench_cuda_atmosphere.jl:1-10](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/examples/bench_cuda_atmosphere.jl)
 
 ## Execution Environment and Dependencies
-The benchmarking engine operates within a pure Julia environment, specifically targeting Julia 1.12 (dev pin 1.12.6; package compat 1.12). It leverages specialized libraries for numerical computation and GPU acceleration.
+The benchmarking engine operates within a pure Julia environment, specifically targeting Julia 1.13 (dev pin 1.13.2; package compat 1.13). It leverages specialized libraries for numerical computation and GPU acceleration.
 
 ### Core Dependencies
 | Dependency | Purpose |
@@ -109,5 +109,4 @@ Benchmarking the Engines provides a robust framework for validating the performa
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

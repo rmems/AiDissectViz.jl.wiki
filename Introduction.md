@@ -92,7 +92,7 @@ Sources: [README.md:70-75](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 
 ## Technical Environment and Dependencies
 
-The project is strictly Julia-based. The development runtime pins **Julia 1.12.6** (`Manifest.toml`); package compatibility is **Julia 1.12** (`Project.toml`). It does not use Node.js, Python, or Docker.
+The project is strictly Julia-based. The development runtime pins **Julia 1.13.2** (`Manifest.toml`); package compatibility is **Julia 1.13** (`Project.toml`). It does not use Node.js, Python, or Docker.
 
 ### Project Dependencies
 The system leverages the Julia ecosystem for visualization and graph theory.
@@ -133,5 +133,4 @@ Sources: [README.md:1-10](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/R
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*

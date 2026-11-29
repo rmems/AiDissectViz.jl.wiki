@@ -88,7 +88,7 @@ The sequence diagram shows the interaction between the play loop, the precompute
 
 The CPU backend is designed to run with minimal external system dependencies, though visual rendering requires an OpenGL context.
 
-*   **Julia Version:** Requires Julia 1.12 for development (pinned in `Manifest.toml`); package compat is Julia 1.12 (`Project.toml`).
+*   **Julia Version:** Requires Julia 1.13 for development (pinned in `Manifest.toml`); package compat is Julia 1.13 (`Project.toml`).
 *   **Headless Operation:** On Linux servers without a monitor, `xvfb-run` is used to provide a virtual X display for `GLMakie` (the visualization engine) even when calculations are performed on the CPU.
 *   **Testing:** The `Pkg.test()` suite runs on the CPU by default. CUDA tests are gracefully skipped if no GPU is detected or if `XAIVIZ_CUDA_AVAILABLE=false` is set in the environment.
 
@@ -116,5 +116,4 @@ Sources: [README.md:42-45](https://github.com/rmems/XAIDissect_Viz.jl/blob/main/
 ---
 
 *Last updated: 2026-09-16*
-*Refreshed by: KAI — wiki refresh for v0.1.0 (main @ `b9edd6c`)*
 *Sources: Cubic AI Wiki (https://www.cubic.dev/wiki/rmems/XAIDissect_Viz.jl) · package tip `b9edd6c` (main @ 0.1.0)*
